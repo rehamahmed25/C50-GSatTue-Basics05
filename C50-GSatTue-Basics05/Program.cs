@@ -23,16 +23,28 @@ namespace C50_GSatTue_Basics05
 
 
 
-            //#endregion
+            #endregion
 
             #region Question 2
             // Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile? 
             //Why?
 
             //Yes , it will compile because it has access modifier internal
-            Books book = new Books();
-            Console.WriteLine(book.copiesInStock);         
+            //Books book = new Books();
+            //Console.WriteLine(book.copiesInStock);         
             #endregion
+
+            #region Question 3
+            //Add a public string Title; field to Book.Set it and print it from Main.
+
+      
+             Books book = new Books();
+
+            book.Title = " . net ";
+
+            Console.WriteLine(book.Title);
+            #endregion
+
 
         }
     }
