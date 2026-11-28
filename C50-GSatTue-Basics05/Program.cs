@@ -1,10 +1,24 @@
-﻿namespace C50_GSatTue_Basics05
+﻿using System.Drawing;
+
+namespace C50_GSatTue_Basics05
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Question 1
+            //Add a private string password = "secret"; field to a Book class. Try to print it from Main
+            //(outside the class). What happens, and why?
+
+            //Solution
+            //Donot Appear passord because it private access modifier
+            //, when i click dot appear 4 methods inheritant
+             Books book = new Books();
+     
+            Console.WriteLine(book.GetHashCode());          //like this
+            #endregion
+
+
         }
     }
 }
