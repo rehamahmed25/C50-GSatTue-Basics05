@@ -4,6 +4,13 @@ namespace C50_GSatTue_Basics05
 {
     internal class Program
     {
+
+      internal  enum Genre {
+            Fiction, 
+            NonFiction,
+            Science 
+      }
+
         static void Main(string[] args)
         {
 
@@ -37,15 +44,27 @@ namespace C50_GSatTue_Basics05
             #region Question 3
             //Add a public string Title; field to Book.Set it and print it from Main.
 
-      
-             Books book = new Books();
 
-            book.Title = " . net ";
+            // Books book = new Books();
 
-            Console.WriteLine(book.Title);
+            //book.Title = " . net ";
+
+            //Console.WriteLine(book.Title);
             #endregion
 
 
+            #region Question 4
+
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
+
+            Books book = new Books();
+
+            Genre genre = Genre.Science;
+
+            Console.WriteLine(genre);
+
+            #endregion
         }
     }
 }
