@@ -7,6 +7,6 @@ namespace C50_GSatTue_Basics05
     internal class Books
     {
         string password = "secret";
-
+        internal int copiesInStock = 5;
     }
 }
