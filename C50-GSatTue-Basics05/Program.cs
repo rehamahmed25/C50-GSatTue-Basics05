@@ -106,10 +106,26 @@ namespace C50_GSatTue_Basics05
             #region Question 7
             //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it. 
 
-            Genre genre = Genre.Fiction;
+            //Genre genre = Genre.Fiction;
 
-            Console.WriteLine(genre.ToString());
+            //Console.WriteLine(genre.ToString());
 
+            #endregion
+
+            #region Question 9
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+            //print the result.  
+
+
+            //???i donot know put i will try
+
+            Genre genre;
+
+            string genreText = "Science";
+            
+            genre = Enum.Parse<Genre>((genreText));
+
+            Console.WriteLine(genre);
             #endregion
         }
     }
