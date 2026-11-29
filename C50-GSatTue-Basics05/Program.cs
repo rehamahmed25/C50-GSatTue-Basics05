@@ -119,13 +119,32 @@ namespace C50_GSatTue_Basics05
 
             //???i donot know put i will try
 
+            //Genre genre;
+
+            //string genreText = "Science";
+
+            //genre = Enum.Parse<Genre>((genreText));
+
+            //Console.WriteLine(genre);
+            #endregion
+
+
+            #region Question 10
+
+            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+            //attempt the conversion. Print "Unknown genre" if it fails.
             Genre genre;
+            string genreText = "Mystery";
+            string x = "Unknown genre";
+            bool b = Enum.TryParse(genreText, out genre);
 
-            string genreText = "Science";
-            
-            genre = Enum.Parse<Genre>((genreText));
+            if (b == true)
+                Console.WriteLine(b);
+            else
+                Console.WriteLine(x);
+             
 
-            Console.WriteLine(genre);
+
             #endregion
         }
     }
