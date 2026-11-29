@@ -58,11 +58,34 @@ namespace C50_GSatTue_Basics05
             //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
             //assign it Genre.Science, and print it.
 
-            Books book = new Books();
+            //Books book = new Books();
 
-            Genre genre = Genre.Science;
+            //Genre genre = Genre.Science;
 
-            Console.WriteLine(genre);
+            //Console.WriteLine(genre);
+
+            #endregion
+
+
+            #region Question 5
+
+            // Using the Genre enum above, print the underlying int value of
+            //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int. 
+
+            /* ده حل 
+            Genre genre;
+
+            do{
+            bool b = int.TryParse(Console.ReadLine(), out int x);
+
+            genre =Enum.IsDefined<Genre>((Genre) x);
+
+            }while(!true);
+
+            int y = (int)genre;
+
+            Console.WriteLine(y);
+            */
 
             #endregion
         }
